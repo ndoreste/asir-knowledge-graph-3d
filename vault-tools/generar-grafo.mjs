@@ -145,7 +145,7 @@ function resolve(target) {
 const ATTACHMENT_EXT = new Set([
   ".pdf", ".png", ".jpg", ".jpeg", ".jfif", ".webp", ".gif", ".svg", ".bmp", ".mp4", ".webm", ".mp3",
   ".docx", ".doc", ".xlsx", ".pptx", ".txt", ".csv", ".json", ".xml", ".xsl", ".dtd", ".html", ".css",
-  ".js", ".sql", ".sh", ".pkt", ".drawio", ".zip", ".canvas",
+  ".js", ".sql", ".sh", ".pkt", ".pcap", ".pcapng", ".drawio", ".zip", ".canvas",
 ]);
 const isAttachment = (target) => ATTACHMENT_EXT.has(extname(target).toLowerCase());
 
