@@ -21,7 +21,7 @@ Convertir dos años de material del ciclo en una **red de conocimiento conectada
 
 | Notas | Enlaces | Unidades didácticas | Conceptos | Huérfanas | Enlaces faltantes |
 |---:|---:|---:|---:|---:|---:|
-| 519 | 5547 | 126 | 310 | 0 | 0 |
+| 530 | 5762 | 135 | 310 | 0 | 0 |
 
 ## Qué demuestra este proyecto
 
